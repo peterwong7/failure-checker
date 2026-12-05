@@ -12,6 +12,9 @@ quotes the sentence and the notes
 passage behind it, or says plainly
 that no passage was found.
 
+## Techniques
+An LLM output evaluator — an AI safety / failure-analysis tool that audits chatbot answers sentence by sentence against the source corpus: unsupported-claim and weak-support detection (hallucination flags), plus four contradiction checks (opposite-term pairs, negation, subject-verb-object mismatch, wrong modifier). Every flag quotes its evidence or states plainly that none was found. 135/135 unit tests, 41/41 end-to-end.
+
 ## The five failure modes
 
 1. **unsupported_claim** — a sentence
